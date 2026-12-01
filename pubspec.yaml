@@ -22,7 +22,7 @@ dependencies:
     path: packages/native_auth
 
   material_ui: ^1.5.0
-  cupertino_ui: ^1.1.1
+  cupertino_ui: ^1.1.7
   crypto: ^3.0.7
   sqlite3: ^3.7.0
   qr: ^4.0.0
